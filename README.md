@@ -1,20 +1,23 @@
 ![Header](header.png)
 
 # Hi there, I'm Emerick! 👋
-Microsoft 365 Analyst who is learning development.
 
-- 🔭 I’m currently working on my own projects in PowerShell to enhance my knowledge
-- 🌱 I’m currently learning Front-end Web Developpement to implement nice interfaces
-- 👯 I’m looking to collaborate on Open source project to strengthen my wed dev skill
+I'm a Microsoft 365 Apps Support Engineer exploring the world of software development and AI engineering.
 
-## 🧑‍💻 Experience
+- 🕸️ **Frontend Development:** Building my skills with HTML, CSS, and JavaScript.
+- 🧠 **AI Engineering:** Learning to integrate AI into real-world applications.
+- 🔚 **Backend Development:** Preparing to explore server-side development.
 
-- Former Deployment Analyst
-- Former Desktop Support Analyst
-- Former Software Packager
+## 🧑‍💻 Professional Background
 
-## 🧠 Learning
- PowerShell, Markdown, HTML, CSS, Javascript
+- Microsoft 365 Apps Support Engineering
+- Software Deployment
+- Desktop Support
+- Software Packaging
+
+## 🚀 My Learning Journey
+
+Expanding my technical expertise from enterprise IT support into frontend development, backend development, and artificial intelligence.
 
 ## 🔗 Links
 [![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://www.egiberne.me/)
